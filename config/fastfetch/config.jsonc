@@ -1,7 +1,11 @@
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
   "logo": {
-    "source": "~/.config/fastfetch/archlogo.txt"
+    "source": "~/.config/fastfetch/archlogo.txt",
+    "color": {
+      "1": "#63b3b2",
+      "2": "#63a0a5"
+    }
   },
   "modules": [
     "title",
@@ -25,5 +29,18 @@
     "poweradapter",
     "break",
     "colors"
-  ]
+  ],
+  "display": {
+    "color": {
+      "keys": "#98b3b2",
+      "title": "#8da0a5"
+    },
+    "percent": {
+      "color": {
+        "green": "#8f9aa3",
+        "yellow": "#b6c9c8",
+        "red": "#fd4663"
+      }
+    }
+  }
 }

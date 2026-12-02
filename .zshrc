@@ -15,7 +15,7 @@ autoload -U colors && colors
 compinit
 # End of lines added by compinstall
 
-alias hrc='nvim ~/.config/hypr/hyprland.conf'
+alias hrc='nvim ~/.config/hypr/hyprland.lua'
 alias rc='nvim ~/.zshrc && source ~/.zshrc'
 alias tree='tree -C'
 alias ls='ls --color=auto'
@@ -24,9 +24,11 @@ alias epita='cd ~/Desktop/EPITA'
 alias personal='cd ~/Desktop/PersonalProjects'
 alias neofetch='fastfetch'
 alias texinit='cp ~/.config/nvim/latex-templates/basic ./main.tex; nvim main.tex'
-alias discord='vesktop'
 alias img='gthumb'
 alias pt='git push --follow-tags'
+alias cat='bat'
+alias vss="git push --force"
+alias cheesepizza="cp"
 
 # BEGIN opam configuration
 # This is useful if you're using opam as it adds:
@@ -36,32 +38,40 @@ alias pt='git push --follow-tags'
 [[ ! -r '/home/avery/.opam/opam-init/init.zsh' ]] || source '/home/avery/.opam/opam-init/init.zsh' > /dev/null 2> /dev/null
 # END opam configuration
 
-trim_names() {
-    PATTERN=$(pwd | sed "s/.*\/\(.*\)/\1/g")
-    echo "Album name: '$PATTERN'"
-    for FILE in * ; do 
-        NEWFILE=$(echo $FILE | sed "s/$PATTERN - //g")
-        mv "$FILE" "$NEWFILE" 
-        echo "moved '$FILE' to '$NEWFILE'"
-    done
+plugins=(
+  git
+  zsh-autosuggestions
+  zsh-syntax-highlighting
+)
+
+autoload -Uz add-zsh-hook
+
+function enable_transience() {
+  if [[ -n $STARSHIP_SHELL ]]; then
+    export STARSHIP_TRANSIENT_PROMPT=1
+  fi
 }
 
-order_names() {
-    for FILE in * ; do 
-        NEWFILE=$(echo $FILE | sed "s/\(.*\) \([0-9]\{2\}\) \(.*\)/\2 - \1 \3/g")
-        mv "$FILE" "$NEWFILE" 
-        echo "moved '$FILE' to '$NEWFILE'"
-    done
-}
+add-zsh-hook precmd enable_transience
 
-export -f trim_names
-export -f order_names
+autoload -Uz compinit
+compinit
 
-clear
-fastfetch 
+zstyle ':completion:*' menu select
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
+
+source <(fzf --zsh)
+
+eval "$(zoxide init zsh)"
+
+source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
+source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
 # Created by `pipx` on 2026-02-02 14:55:51
 export PATH="$PATH:/home/avery/.local/bin"
 
 
 export QSYS_ROOTDIR="/home/avery/altera_lite/25.1std/quartus/sopc_builder/bin"
+eval "$(starship init zsh)"
+export PATH=$PATH:/opt/intelFPGA_lite/22.1std/quartus/bin
+export PATH="/opt/cuda/bin:$PATH"

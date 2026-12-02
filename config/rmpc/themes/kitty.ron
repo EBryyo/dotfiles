@@ -1,0 +1,35 @@
+#![enable(implicit_some)]
+(
+    default_style: (
+        fg: "white",
+        bg: "black",
+    ),
+
+    current_item_style: (
+        fg: "black",
+        bg: "magenta",
+        modifiers: ("Bold"),
+    ),
+
+    highlighted_item_style: (
+        modifiers: ("Bold"),
+    ),
+
+    border_style: (
+        fg: "white",
+        modifiers: ("Dim"),
+    ),
+
+    highlight_border_style: (
+        fg: "white",
+        modifiers: ("Dim"),
+    ),
+
+    progress_bar_style: (
+        fg: "white",
+    ),
+
+    scrollbar_style: (
+        fg: "white",
+    )
+)

@@ -1,11 +1,11 @@
-sw_volume: 67
+sw_volume: 86
 audio_device_state:1:PipeWire Output
 audio_device_state:1:my_fifo
 state: pause
-current: 4
-time: 153.34
+current: 0
+time: 231.75
 random: 0
-repeat: 0
+repeat: 1
 single: 0
 consume: 0
 crossfade: 0
@@ -13,13 +13,18 @@ mixrampdb: 0
 mixrampdelay: -1
 lastloadedplaylist: 
 playlist_begin
-0:LAPFOX - HALLEY LABS/Darius + Rotteen - MORE ADVENTURES ~_𝑻_𝒉_𝒆 𝑭_𝒐_𝒓_𝒆_𝒗_𝒆_𝒓 𝑭_𝒊_𝒆_𝒍_𝒅_𝒕_𝒓_𝒊_𝒑_~/Darius + Rotteen - MORE ADVENTURES ~𝑻𝒉𝒆 𝑭𝒐 - 01 𝚛𝚘𝚘𝚖 𝙱𝟶𝟹 ~𝒕𝒉𝒆 𝒈𝒆𝒂𝒓𝒔 𝒕𝒖𝒓𝒏 𝒐𝒏𝒄𝒆 𝒎𝒐𝒓.mp3
-1:LAPFOX - HALLEY LABS/Darius + Rotteen - MORE ADVENTURES ~_𝑻_𝒉_𝒆 𝑭_𝒐_𝒓_𝒆_𝒗_𝒆_𝒓 𝑭_𝒊_𝒆_𝒍_𝒅_𝒕_𝒓_𝒊_𝒑_~/Darius + Rotteen - MORE ADVENTURES ~𝑻𝒉𝒆 𝑭𝒐 - 02 ⌜𝙏𝙄𝘾𝙆𝙀𝙏 𝙋𝙇𝙀𝘼𝙎𝙀-⌟.mp3
-2:LAPFOX - HALLEY LABS/Darius + Rotteen - MORE ADVENTURES ~_𝑻_𝒉_𝒆 𝑭_𝒐_𝒓_𝒆_𝒗_𝒆_𝒓 𝑭_𝒊_𝒆_𝒍_𝒅_𝒕_𝒓_𝒊_𝒑_~/Darius + Rotteen - MORE ADVENTURES ~𝑻𝒉𝒆 𝑭𝒐 - 03 Groovy Grove.mp3
-3:LAPFOX - HALLEY LABS/Darius + Rotteen - MORE ADVENTURES ~_𝑻_𝒉_𝒆 𝑭_𝒐_𝒓_𝒆_𝒗_𝒆_𝒓 𝑭_𝒊_𝒆_𝒍_𝒅_𝒕_𝒓_𝒊_𝒑_~/Darius + Rotteen - MORE ADVENTURES ~𝑻𝒉𝒆 𝑭𝒐 - 04 meet me at 𝑪𝑨𝑵𝒀𝑶𝑵 𝑪𝑹𝑶𝑺𝑺𝑰𝑵𝑮.mp3
-4:LAPFOX - HALLEY LABS/Darius + Rotteen - MORE ADVENTURES ~_𝑻_𝒉_𝒆 𝑭_𝒐_𝒓_𝒆_𝒗_𝒆_𝒓 𝑭_𝒊_𝒆_𝒍_𝒅_𝒕_𝒓_𝒊_𝒑_~/Darius + Rotteen - MORE ADVENTURES ~𝑻𝒉𝒆 𝑭𝒐 - 05 Feedback Forest α.mp3
-5:LAPFOX - HALLEY LABS/Darius + Rotteen - MORE ADVENTURES ~_𝑻_𝒉_𝒆 𝑭_𝒐_𝒓_𝒆_𝒗_𝒆_𝒓 𝑭_𝒊_𝒆_𝒍_𝒅_𝒕_𝒓_𝒊_𝒑_~/Darius + Rotteen - MORE ADVENTURES ~𝑻𝒉𝒆 𝑭𝒐 - 06 otherside station scramble.mp3
-6:LAPFOX - HALLEY LABS/Darius + Rotteen - MORE ADVENTURES ~_𝑻_𝒉_𝒆 𝑭_𝒐_𝒓_𝒆_𝒗_𝒆_𝒓 𝑭_𝒊_𝒆_𝒍_𝒅_𝒕_𝒓_𝒊_𝒑_~/Darius + Rotteen - MORE ADVENTURES ~𝑻𝒉𝒆 𝑭𝒐 - 07 𝖂𝖎𝖓𝖙𝖊𝖗𝖋𝖆𝖚𝖓 & 𝑻𝒉𝒆 𝑴𝒂𝒄𝒉𝒊𝒏𝒆.mp3
-7:LAPFOX - HALLEY LABS/Darius + Rotteen - MORE ADVENTURES ~_𝑻_𝒉_𝒆 𝑭_𝒐_𝒓_𝒆_𝒗_𝒆_𝒓 𝑭_𝒊_𝒆_𝒍_𝒅_𝒕_𝒓_𝒊_𝒑_~/Darius + Rotteen - MORE ADVENTURES ~𝑻𝒉𝒆 𝑭𝒐 - 08 Turn to Dust.mp3
-8:LAPFOX - HALLEY LABS/Darius + Rotteen - MORE ADVENTURES ~_𝑻_𝒉_𝒆 𝑭_𝒐_𝒓_𝒆_𝒗_𝒆_𝒓 𝑭_𝒊_𝒆_𝒍_𝒅_𝒕_𝒓_𝒊_𝒑_~/Darius + Rotteen - MORE ADVENTURES ~𝑻𝒉𝒆 𝑭𝒐 - 09 𝚣𝚘𝚗𝚎 ~𝒕𝒉𝒆 𝒊𝒏𝒕𝒆𝒓𝒔𝒕𝒊𝒄𝒆~.mp3
+0:King Crimson/Three of a Perfect Pair.zip/Three of a Perfect Pair.mp3
+1:King Crimson/Three of a Perfect Pair.zip/Model Man.mp3
+2:King Crimson/Three of a Perfect Pair.zip/Sleepless.mp3
+3:King Crimson/Three of a Perfect Pair.zip/Man With An Open Heart.mp3
+4:King Crimson/Three of a Perfect Pair.zip/Nuages (That Which Passes, Passes Like Clouds).mp3
+5:King Crimson/Three of a Perfect Pair.zip/Industry.mp3
+6:King Crimson/Three of a Perfect Pair.zip/Dig Me.mp3
+7:King Crimson/Three of a Perfect Pair.zip/No Warning.mp3
+8:King Crimson/Three of a Perfect Pair.zip/Larks' Tongues In Aspic, Pt. III.mp3
+9:King Crimson/Three of a Perfect Pair.zip/The King Crimson Barber Shop.mp3
+10:King Crimson/Three of a Perfect Pair.zip/Industrial Zone A.mp3
+11:King Crimson/Three of a Perfect Pair.zip/Industrial Zone B.mp3
+12:King Crimson/Three of a Perfect Pair.zip/Sleepless (Tony Levin Mix).mp3
+13:King Crimson/Three of a Perfect Pair.zip/Sleepless (Bob Clearmountain Mix).mp3
 playlist_end
